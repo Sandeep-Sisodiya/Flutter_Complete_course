@@ -1,0 +1,34 @@
+import 'package:flutter/material.dart';
+
+void main(){
+  runApp(FlutterApp());
+}
+
+class FlutterApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext){
+    return MaterialApp(
+      title: "Flutter App",
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+          primarySwatch: Colors.blue
+      ),
+      home: DashBoardScreen(),
+    );
+  }
+}
+
+class DashBoardScreen extends StatelessWidget{
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text("Dashboard"),
+        //backgroundColor: Colors.orange,
+      ),
+      body: Container(
+        color: Colors.blue.shade50,
+      ),
+    );
+  }
+}
