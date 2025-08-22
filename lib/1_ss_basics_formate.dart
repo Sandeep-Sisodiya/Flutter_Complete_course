@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-void main(){
-  runApp(FlutterApp());
+void main(){  // This is the entry section of the Futter app
+  runApp(FlutterApp()); // Here runApp launches the app and we start the app with FlutterApp();
 }
 
 class FlutterApp extends StatelessWidget {

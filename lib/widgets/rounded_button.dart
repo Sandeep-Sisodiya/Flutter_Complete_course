@@ -37,7 +37,7 @@ class RoundedButton extends StatelessWidget {
               style: textStyle,
             ),
       style: ElevatedButton.styleFrom(
-          primary: bgColor,
+          backgroundColor: bgColor,
           shadowColor: bgColor,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.only(topRight: Radius.circular(21),
