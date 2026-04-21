@@ -26,6 +26,8 @@ class MyHomePage extends StatefulWidget{
   // If we we have only one return type state
   @override
   State<StatefulWidget> createState() => MyHomeState();
+  // OR
+  //   MyHomeState createState() => MyHomeState();
 
   //otherwise
   // @override
