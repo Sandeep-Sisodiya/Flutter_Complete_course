@@ -41,7 +41,8 @@ class _MyHomePageState extends State<MyHomePage> {
           width: 100,
           height: 100,
           color: Colors.grey,
-          child: Center(child: Text('Hello World')),
+          child: Center(child: Text("Practice"),),
+
         ),
       ), // This trailing comma makes auto-formatting nicer for build methods.
     );

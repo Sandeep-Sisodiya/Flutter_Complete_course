@@ -28,7 +28,7 @@ class DashBoardScreen extends StatelessWidget{
         //backgroundColor: Colors.orange,
       ),
       body: Container(        // body is the main screen area
-        color: Colors.blue.shade50, // background color of screen
+        color: Colors.blue.shade50,// background color of screen
       ),
     );
   }
